@@ -29,8 +29,7 @@ Open-source community maintaining modern, real-world implementations of the offi
       <a href="https://spring-petclinic.github.io/docs/forks.html#core"><strong>Core &amp; Languages</strong></a><br>
       <a href="https://github.com/spring-projects/spring-petclinic">Spring Boot (Official)</a> ·
       <a href="https://github.com/spring-petclinic/spring-petclinic-kotlin">Kotlin</a> ·
-      <a href="https://github.com/spring-petclinic/spring-framework-petclinic">Classic Spring Framework</a> ·
-      <a href="https://github.com/arey/quarkus-spring-petclinic">Quarkus</a>
+      <a href="https://github.com/spring-petclinic/spring-framework-petclinic">Classic Spring Framework</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://spring-petclinic.github.io/docs/forks.html#cloud"><strong>Microservices &amp; Cloud</strong></a><br>
