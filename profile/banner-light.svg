@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" fill="none" role="img" aria-label="The Spring PetClinic Community - One legendary domain. Dozens of ways to build with Spring.">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="209" rx="16"/>
+    </clipPath>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="880" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F9F5"/>
+      <stop offset="100%" stop-color="#EBF4EE"/>
+    </linearGradient>
+    <linearGradient id="hex-accent-light" x1="720" y1="0" x2="880" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#80EA6E"/>
+      <stop offset="100%" stop-color="#6DB33F"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base light Bauhaus background -->
+    <rect width="880" height="210" fill="url(#bg-light)"/>
+
+    <!-- Bauhaus geometric accents (matching spring-petclinic.github.io hero) -->
+    <polygon points="735,-10 890,-10 890,145 795,145 735,62" fill="#80EA6E" fill-opacity="0.72"/>
+    <polygon points="815,-10 890,-10 890,108 815,108" fill="#6DB33F" fill-opacity="0.92"/>
+    <path d="M736 18 H834 Q848 18 855 30 L904 114 Q911 126 904 138 L855 222 Q848 234 834 234 H736 Q722 234 715 222 L666 138 Q659 126 666 114 L715 30 Q722 18 736 18 Z" fill="#FFFFFF" fill-opacity="0.58" stroke="#6DB33F" stroke-opacity="0.28" stroke-width="1.5"/>
+
+    <!-- Subtle bottom-left geometric corner -->
+    <polygon points="-10,152 48,215 -10,215" fill="#6DB33F" fill-opacity="0.78"/>
+    <polygon points="-10,180 78,215 -10,215" fill="#80EA6E" fill-opacity="0.58"/>
+
+    <!-- Official Community Logo (Hexagon + Paw + Plus) -->
+    <g transform="translate(52, 49) scale(0.88)">
+      <path d="M41 14H87Q93 14 96 19.2L119 58.8Q122 64 119 69.2L96 108.8Q93 114 87 114H41Q35 114 32 108.8L9 69.2Q6 64 9 58.8L32 19.2Q35 14 41 14Z" fill="#6DB33F"/>
+      <path d="M31.5 51.5C35.2 48.8 40.6 51.5 43.2 57.2C45.7 62.6 44.3 68.4 40.2 70.1C36.1 71.8 31.1 68.4 29 62.8C27.2 58 28.4 53.7 31.5 51.5Z" fill="#FFFFFF"/>
+      <path d="M51 31.5C55.6 30.8 60 35.6 60.8 42.6C61.6 49.4 58.3 55 53.6 55.6C48.9 56.2 44.6 51.4 44.1 44.5C43.6 38.1 46.7 32.1 51 31.5Z" fill="#FFFFFF"/>
+      <path d="M77 31.5C72.4 30.8 68 35.6 67.2 42.6C66.4 49.4 69.7 55 74.4 55.6C79.1 56.2 83.4 51.4 83.9 44.5C84.4 38.1 81.3 32.1 77 31.5Z" fill="#FFFFFF"/>
+      <path d="M96.5 51.5C92.8 48.8 87.4 51.5 84.8 57.2C82.3 62.6 83.7 68.4 87.8 70.1C91.9 71.8 96.9 68.4 99 62.8C100.8 58 99.6 53.7 96.5 51.5Z" fill="#FFFFFF"/>
+      <path d="M64 57.5C55.5 57.5 50.5 64 46.5 70.2C42.2 76.8 38.5 80.5 38.5 86.2C38.5 93.2 44.2 97.2 50.8 96.6C55.6 96.1 59.5 93.4 64 93.4C68.5 93.4 72.4 96.1 77.2 96.6C83.8 97.2 89.5 93.2 89.5 86.2C89.5 80.5 85.8 76.8 81.5 70.2C77.5 64 72.5 57.5 64 57.5Z" fill="#FFFFFF"/>
+      <rect x="60.8" y="68.5" width="6.4" height="18.6" rx="1.6" fill="#6DB33F"/>
+      <rect x="54.7" y="74.6" width="18.6" height="6.4" rx="1.6" fill="#6DB33F"/>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <g transform="translate(186, 44)">
+      <rect width="276" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.9" stroke="#CFE3C8" stroke-width="1"/>
+      <circle cx="15" cy="12" r="3.5" fill="#6DB33F"/>
+      <text x="26" y="15.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#2E6B0E">OPEN SOURCE · APACHE 2.0 · SINCE 2003</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="186" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#191E1E">Spring PetClinic Community</text>
+
+    <!-- Subtitle -->
+    <text x="186" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#475569">
+      One legendary domain. <tspan font-weight="700" fill="#2E6B0E">Dozens of ways</tspan> to build with Spring.
+    </text>
+
+    <!-- URL Pill -->
+    <text x="186" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#52606D">spring-petclinic.github.io</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="879" height="209" rx="16" stroke="#D5E4D0" stroke-width="1"/>
+</svg>
